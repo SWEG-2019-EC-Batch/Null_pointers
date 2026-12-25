@@ -1,4 +1,5 @@
-Question: Write a program that declares and initializes an array named voltage. The array size is determined by the initialized values provided. Print the elements stored at even and odd indexes on separate lines.
+/* Question: Write a program that declares and initializes an array named voltage. The array size is determined by the initialized values provided. Print the elements stored at even and odd indexes on separate lines.
+*/
 
 #include <iostream>
 using namespace std;
